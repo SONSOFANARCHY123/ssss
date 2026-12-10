@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS reminders (id INTEGER PRIMARY KEY AUTOINCREMENT, chat_id TEXT NOT NULL, user_id TEXT NOT NULL, due_at INTEGER NOT NULL, message TEXT NOT NULL, created_at INTEGER NOT NULL, sent_at INTEGER);
+CREATE INDEX IF NOT EXISTS idx_reminders_due ON reminders(sent_at, due_at);
+CREATE TABLE IF NOT EXISTS seen_posts (post_key TEXT PRIMARY KEY, created_at INTEGER NOT NULL);
