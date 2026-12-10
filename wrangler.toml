@@ -1,0 +1,21 @@
+name = "universal-telegram-bot"
+main = "index.js"
+compatibility_date = "2026-12-10"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "universal-telegram-bot"
+database_id = "d20998f6-48b6-4671-a397-23bb15075ccd"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["* * * * *"]
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+
+[observability.traces]
+enabled = true
